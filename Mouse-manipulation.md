@@ -15,9 +15,11 @@ Mouse.SetMethodFrom<mouse_event>();
 
 The class which holds the exact same name (`NtUserSendInput`) is responsible for implementing a fully managed version of calling this function's machinecode.
 
+**Note: `NtUserSendInput` has 2 seperate classes for Mouse & Keyboard! So the namespaces are different but the functions are called the same!**
+
 Usage:
 ```csharp
-Mouse.SetMethodFrom<MouseDD>(); 
+Mouse.SetMethodFrom<NtUserSendInput>(); 
 ```
 
 ## NtUserInjectMouseInput
