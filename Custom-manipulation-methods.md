@@ -28,6 +28,14 @@ public class MyMouseMethod : IKeyboardInput
         // add relative-mouse-moving logic
         return true; // true = succeeded, false = failed 
     }
+
+    public void Dispose()
+    {
+      // add dispose logic
+      // you can add stuff like releasing the held keys, as the library doesn't take care of it
+    }
+
+    ~MyMouseMethod() => Dispose();
 }
 ```
 
@@ -53,6 +61,14 @@ public class MyKeyboardMethod : IKeyboardInput
         // add release logic
         return true; // true = succeeded, false = failed 
     }
+
+    public void Dispose()
+    {
+      // add dispose logic
+      // you can add stuff like releasing the held keys, as the library doesn't take care of it
+    }
+
+    ~MyMouseMethod() => Dispose();
 }
 ```
 
