@@ -1,5 +1,24 @@
 Every mouse-manipulation related function is called through the static class "Mouse".
 
+# Basic usage
+
+```csharp
+// Set the mouse method to use the ddxoft virtual mouse & keyboard driver
+Mouse.SetMethodFrom<MouseDD>(); 
+
+// Sets the current position of the cursor
+Mouse.SetCursorPos(50, 150); 
+
+// Moves the mouse by 50 pixels relative to its current position
+Mouse.Move(50, 50); 
+
+// Will set the cursor position to the center of the given UIElement.
+Mouse.SetCursorPos(myButton);
+
+// Will click the left mouse-button with a 1 second delay between pressing & releasing
+Mouse.Click(MouseKey.Left, 1); 
+```
+
 # Manipulation methods
 
 ## mouse_event
