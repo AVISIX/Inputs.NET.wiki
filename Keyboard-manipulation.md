@@ -1,5 +1,15 @@
 Every (*built-in*) keyboard-manipulation related function is called through the static class "Keyboard".
 
+# Basic usage
+
+```csharp
+// Set the keyboard method to use the undocumented "NtUserInjectKeyboardInput"-function
+Keyboard.SetMethodFrom<NtUserInjectKeyboardInput>(); 
+
+// Click the "W"-key with a 1 second delay between pressing & releasing
+Keyboard.Click(VK.KEY_W, 1); 
+```
+
 # Manipulation methods
 
 ## keybd_event
