@@ -33,7 +33,7 @@ var jsonString = recorder.RecordCollection.ToJson();
 ## Playing
 
 Before we can start playing our recording, we must first load it from a file (*or json-string, whatever fits your needs*):
-```
+```csharp
 var macro = new KeyMacroCollection();
 
 // load it from a file
@@ -44,7 +44,7 @@ macro.FromString(myMacroJsonObject);
 ```
 
 Once we have loaded the macro we want to play, we must create our player:
-```
+```csharp
 // create our player object
 KeyboardMacroPlayer player = new KeyboardMacroPlayer(macro);
 
